@@ -315,6 +315,35 @@ class TestUserRole(TestUserRoleCommon):
         # Check that the role has the correct groups (even if the order is not equal)
         self.assertEqual(set(new_role.implied_ids.ids), set(user_group_ids))
 
+    def test_role_default_user(self):
+        """
+        Test that portal user has the right role and groups based on the portal
+        template.
+        """
+        self.role1_id.is_default = True
+        self.role2_id.is_default = True
+        portal_template = self.env.ref("base.template_portal_user_id")
+        portal_group = self.env.ref("base.group_portal")
+        vals = {
+            "name": "Portal Role",
+            "implied_ids": [Command.set(portal_group.ids)],
+        }
+        portal_role = self.role_model.create(vals)
+        portal_template.write(
+            {"role_line_ids": [Command.create({"role_id": portal_role.id})]}
+        )
+        portal_user = portal_template.copy(
+            {
+                "name": "New portal user",
+                "login": "new_portal_user",
+                "active": True,
+            }
+        )
+        portal_user = portal_user.with_context(active_test=False)
+        self.assertEqual(portal_user.user_role_ids, portal_role)
+        self.assertNotIn(self.group_user_id, portal_user.group_ids)
+        self.assertIn(portal_role.group_id, portal_user.group_ids)
+
 
 @tagged("post_install", "-at_install")
 class TestUserRoleMail(TestUserRoleCommon):

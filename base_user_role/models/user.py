@@ -125,3 +125,24 @@ class ResUsers(models.Model):
                 vals["group_ids"] = groups
                 super(ResUsers, user).write(vals)
         return True
+
+    def copy(self, default=None):
+        portal_user = self.env.ref(
+            "base.template_portal_user_id", raise_if_not_found=False
+        )
+        if portal_user and self == portal_user:
+            default = dict(default or {})
+            default["role_line_ids"] = [
+                fields.Command.create(
+                    {
+                        "role_id": role_line.role_id.id,
+                        "date_from": role_line.date_from,
+                        "date_to": role_line.date_to,
+                        "is_enabled": role_line.is_enabled,
+                    }
+                )
+                for role_line in portal_user.with_context(
+                    active_test=False
+                ).role_line_ids
+            ]
+        return super().copy(default=default)
