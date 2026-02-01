@@ -13,7 +13,14 @@ class TestBaseExternalDbsource(common.TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.dbsource = cls.env.ref("base_external_dbsource_mssql.demo_mssql")
+        cls.dbsource = cls.env["base.external.dbsource"].create(
+            {
+                "name": "MSSQL Test",
+                "connector": "mssql",
+                "conn_string": "mssql+pymssql://test:%s@localhost/test",
+                "password": "test",
+            }
+        )
 
     def test_connection_close_mssql(self):
         """It should close the connection"""
