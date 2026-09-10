@@ -3,4 +3,4 @@
 
 from . import res_users_role_line
 from . import res_users
-from . import ir_http
+from . import ir_model_access

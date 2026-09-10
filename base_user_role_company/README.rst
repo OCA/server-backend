@@ -63,7 +63,7 @@ Usage
 =====
 
 Select the active companies from the web client widget, near the top
-right corner. When doing so, the User's security Groups are recomputed,
+right corner. When doing so, the User's permissions are recomputed,
 based on the Roles.
 
 When the user changes the company selection, only the groups available

@@ -46,17 +46,6 @@ class ResUsers(models.Model):
         for user in self:
             user.user_role_ids = user.role_line_ids.mapped("role_id")
 
-    @api.model_create_multi
-    def create(self, vals_list):
-        new_records = super().create(vals_list)
-        new_records.set_groups_from_roles()
-        return new_records
-
-    def write(self, vals):
-        res = super().write(vals)
-        self.sudo().set_groups_from_roles()
-        return res
-
     def _get_enabled_roles(self):
         return self.role_line_ids.filtered(lambda rec: rec.is_enabled)
 
