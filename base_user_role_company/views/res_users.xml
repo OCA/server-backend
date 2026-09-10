@@ -2,8 +2,8 @@
 <!-- Copyright 2024 Camptocamp SA
      License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
 <odoo>
-    <record id="view_res_users_form_inherit" model="ir.ui.view">
-        <field name="name">res.users.form.inherit</field>
+    <record id="view_res_users_form_inherit_company" model="ir.ui.view">
+        <field name="name">res.users.form.inherit.company</field>
         <field name="model">res.users</field>
         <field name="inherit_id" ref="base_user_role.view_res_users_form_inherit" />
         <field name="arch" type="xml">
@@ -13,6 +13,15 @@
                   different company. -->
                 <attribute name="domain">[]</attribute>
             </field>
+
+            <!-- Add `company_id` -->
+            <xpath
+                expr="//field[@name='role_line_ids']//field[@name='role_id']"
+                position="after"
+            >
+                <field name="allowed_company_ids" column_invisible="1" />
+                <field name="company_id" groups="base.group_multi_company" />
+            </xpath>
         </field>
     </record>
 </odoo>
