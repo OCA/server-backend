@@ -30,8 +30,7 @@ class TestUserRoleCompany(TransactionCase):
         # ==Role=== ==Company== C1  C2  C1+C2
         # Role A                Yes Yes Yes
         # Role B    Company1    Yes
-        # Role C    Company1    Yes     Yes
-        # Role C    Company2        Yes Yes
+        # Role C    Company1+2  Yes Yes Yes
         self.User = self.env["res.users"]
         user_vals = {
             "name": "ROLES TEST USER",
@@ -40,13 +39,13 @@ class TestUserRoleCompany(TransactionCase):
             "role_line_ids": [
                 Command.create({"role_id": self.roleA.id}),
                 Command.create(
-                    {"role_id": self.roleB.id, "company_id": self.company1.id}
+                    {"role_id": self.roleB.id, "company_ids": self.company1.ids}
                 ),
                 Command.create(
-                    {"role_id": self.roleC.id, "company_id": self.company1.id}
-                ),
-                Command.create(
-                    {"role_id": self.roleC.id, "company_id": self.company2.id}
+                    {
+                        "role_id": self.roleC.id,
+                        "company_ids": (self.company1 | self.company2).ids,
+                    }
                 ),
             ],
         }
@@ -97,7 +96,7 @@ class TestUserRoleCompany(TransactionCase):
             "company_ids": [Command.set([self.company1.id, self.company2.id])],
             "role_line_ids": [
                 Command.create(
-                    {"role_id": self.roleA.id, "company_id": self.company3.id}
+                    {"role_id": self.roleA.id, "company_ids": self.company3.ids}
                 ),
             ],
         }

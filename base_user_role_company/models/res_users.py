@@ -32,14 +32,14 @@ class ResUsers(models.Model):
         else:
             company_ids = set(self.company_id.ids)
 
-        company_roles_lines = res.filtered("company_id")
+        company_roles_lines = res.filtered("company_ids")
         global_roles_lines = res - company_roles_lines
         company_roles_lines_intersect = company_roles_lines.browse()
         for role_lines in company_roles_lines.grouped("role_id").values():
             role_line_companies = self.role_line_ids.filtered(
                 lambda x, rl=role_lines: x.role_id == rl.role_id
             )
-            if company_ids <= set(role_line_companies.mapped("company_id").ids):
+            if company_ids <= set(role_line_companies.company_ids.ids):
                 company_roles_lines_intersect |= role_lines
 
         return global_roles_lines | company_roles_lines_intersect
