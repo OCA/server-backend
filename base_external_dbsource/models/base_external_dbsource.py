@@ -84,18 +84,19 @@ class BaseExternalDbsource(models.Model):
         self.ensure_one()
         return self._current_table_by_id.get(self.id)
 
-    @api.depends("conn_string", "password")
+    @api.depends("conn_string", "password", "connector")
     def _compute_conn_string_full(self):
         for record in self:
+            conn_string = record.conn_string or ""
             if record.password:
-                if "%s" not in record.conn_string:
+                if "%s" not in conn_string:
                     pwd_string = getattr(
                         record,
                         f"PWD_STRING_{record.connector.upper()}",
                         record.PWD_STRING,
                     )
-                    record.conn_string += pwd_string
-                record.conn_string_full = record.conn_string % record.password
+                    conn_string += pwd_string
+                record.conn_string_full = conn_string % record.password
             else:
                 record.conn_string_full = record.conn_string
 
@@ -120,8 +121,8 @@ class BaseExternalDbsource(models.Model):
         """
 
         method = self._get_adapter_method("connection_open")
+        connection = method()
         try:
-            connection = method()
             yield connection
         finally:
             try:
