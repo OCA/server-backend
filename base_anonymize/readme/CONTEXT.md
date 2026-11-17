@@ -1,3 +1,5 @@
 This module was developed because the OCA internal tools workgroup needs access to the OCA database, but shouldn't have access to the data of OCA members.
 
-It should be useful in any setting where external developers need access to a database, or for setting up test instances.
+It should be useful in any setting where external developers need access to a database, or for setting up test and staging instances from a copy of production.
+
+`odoo-bin obfuscate` encrypts a fixed list of columns with a password and can be reversed with `--unobfuscate`: it is meant for handing a database over temporarily, and Odoo itself warns that it is not safe for giving data to third parties. This module overwrites values irreversibly, so the result can be handed over for good. It covers far more of the core (users and passwords, bank accounts, invoices, attachments, mail queue, Italian e-invoicing...), lets each definition protect records through a domain, writes plausible values that still pass validation, and refuses to run on a database that was not neutralized. How anonymous the result is depends on the definitions covering every field that holds personal data: modules adding such fields need definitions of their own.
