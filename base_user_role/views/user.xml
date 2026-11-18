@@ -27,10 +27,16 @@
             <xpath expr="//page[@name='access_rights']/group" position="before">
                 <field name="show_alert" invisible="1" />
                 <div
-                    class="alert alert-info text-center o_form_header"
+                    class="alert alert-info alert-dismissible text-center o_form_header"
                     invisible="not show_alert"
                     role="alert"
                 >
+                    <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="alert"
+                        aria-label="Close"
+                    />
                     <div>
                         <strong
                         >The access rights of this user are managed by roles.</strong>
@@ -39,7 +45,6 @@
                         <em
                         >Any configuration changes made here will not be persistent.</em>
                     </div>
-                    <a class="close" data-bs-dismiss="alert" href="#">x</a>
                 </div>
             </xpath>
             <xpath
