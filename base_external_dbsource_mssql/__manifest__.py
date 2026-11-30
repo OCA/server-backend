@@ -4,7 +4,7 @@
 # License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl).
 {
     "name": "External Database Source - MSSQL",
-    "version": "18.0.1.0.4",
+    "version": "20.0.1.0.0",
     "category": "Tools",
     "author": "Daniel Reis, LasLabs, Odoo Community Association (OCA)",
     "maintainers": ["anddago78"],
@@ -13,9 +13,7 @@
     "depends": ["base_external_dbsource"],
     "external_dependencies": {
         "python": [
-            "pymssql<=2.2.5 ; python_version <= '3.10'",
-            "pymssql<=2.2.8 ; python_version < '3.12'",
-            "pymssql<=2.3.7 ; python_version >= '3.12'",
+            "pymssql",
             "sqlalchemy",
         ]
     },

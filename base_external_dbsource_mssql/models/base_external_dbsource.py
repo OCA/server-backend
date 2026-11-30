@@ -34,7 +34,7 @@ class BaseExternalDbsource(models.Model):
         return sqlalchemy.create_engine(self.conn_string_full).connect()
 
     def _execute_mssql(self, sqlquery, sqlparams, metadata):
-        rows, cols = list(), list()
+        rows, cols = [], []
         # Convert to accepted object by sqlalchemy
         sqlquery = text(sqlquery)
         for record in self:
