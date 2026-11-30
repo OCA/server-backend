@@ -1,6 +1,6 @@
-<?xml version="1.0" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
-    <record model="base.external.dbsource" id="demo_mysql">
+    <record id="demo_mysql" model="base.external.dbsource">
         <field name="name">MySQL Demo</field>
         <field
             name="conn_string"
