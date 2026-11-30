@@ -25,7 +25,7 @@ class BaseExternalDbsource(models.Model):
 
     def execute_mysql(self, sqlquery, sqlparams, metadata):
         # FIXME: Duplicated method in modules to be consolidated in base
-        rows, cols = list(), list()
+        rows, cols = [], []
         for record in self:
             with record.connection_open() as connection:
                 if sqlparams is None:
