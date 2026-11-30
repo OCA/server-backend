@@ -34,7 +34,7 @@ class BaseExternalDbsource(models.Model):
         return sqlalchemy.create_engine(self.conn_string_full).connect()
 
     def _execute_mssql(self, sqlquery, sqlparams, metadata):
-        rows, cols = list(), list()
+        rows, cols = [], []
         # Convert to accepted object by sqlalchemy
         sqlquery = text(sqlquery)
         for record in self:
@@ -43,13 +43,17 @@ class BaseExternalDbsource(models.Model):
                     cur = connection.execute(sqlquery)
                 else:
                     cur = connection.execute(sqlquery, sqlparams)
-                if metadata:
-                    cols = list(cur.keys())
-                # If the query doesn't return rows, trying to get them anyway
-                # will raise an exception `sqlalchemy.exc.ResourceClosedError`
-                rows = [r for r in cur] if cur.returns_rows else []
-                # cur.returns_rows is False for DML (INSERT/UPDATE/DELETE),
-                # which need an explicit commit to persist changes.
-                if not cur.returns_rows:
+                if cur.returns_rows:
+                    if metadata:
+                        cols = list(cur.keys())
+                    rows = list(cur)
+                else:
+                    # If the query doesn't return rows, trying to get them anyway
+                    # will raise an exception `sqlalchemy.exc.ResourceClosedError`
+                    rows = []
+                    if metadata:
+                        cols = []
+                    # DML statements without a RETURNING/OUTPUT result set need
+                    # an explicit commit to persist changes.
                     connection.commit()
         return rows, cols
