@@ -1,6 +1,6 @@
-<?xml version="1.0" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo noupdate="1">
-    <record model="base.external.dbsource" id="demo_mssql">
+    <record id="demo_mssql" model="base.external.dbsource">
         <field name="name">MSSQL Demo</field>
         <field
             name="conn_string"
