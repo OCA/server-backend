@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo noupdate="1">
+    <record id="demo_mssql" model="base.external.dbsource">
+        <field name="name">MSSQL Demo</field>
+        <field
+            name="conn_string"
+        >mssql+pymssql://myUsername:%s@myServerAddress:port/myDataBase</field>
+        <field name="password">password</field>
+        <field name="connector">mssql</field>
+    </record>
+</odoo>
