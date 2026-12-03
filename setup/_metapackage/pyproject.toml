@@ -1,7 +1,8 @@
 [project]
 name = "odoo-addons-oca-server-backend"
-version = "20.0.20261202.0"
+version = "20.0.20261203.0"
 dependencies = [
+    "odoo-addon-base_external_dbsource==20.0.*",
     "odoo-addon-base_user_role==20.0.*",
 ]
 classifiers=[
