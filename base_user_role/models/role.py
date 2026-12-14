@@ -190,8 +190,30 @@ class ResUsersRoleLine(models.Model):
                 if today > date_to:
                     role_line.is_enabled = False
 
+    # -------------------------------------------------
+    # ORM overwrite
+    # -------------------------------------------------
+    @api.model_create_multi
+    def create(self, vals_list):
+        """When creating a new user with roles, set its groups from roles"""
+        lines = super().create(vals_list)
+        lines.user_id.set_groups_from_roles(force=True)
+        return lines
+
+    def write(self, vals):
+        """
+        When changing `user_id`, `date_from` or `date_to`, we need to update user groups
+        in database from the roles, so the user permissions apply immediatly
+        """
+        users = self.user_id
+        res = super().write(vals)
+        if "user_id" in vals:
+            users |= self.user_id
+        users.set_groups_from_roles(force=True)
+        return res
+
     def unlink(self):
-        users = self.mapped("user_id")
+        users = self.user_id
         res = super().unlink()
         users.set_groups_from_roles(force=True)
         return res
