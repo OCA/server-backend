@@ -6,147 +6,174 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 23:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server_sort_line__action_id
+#, fuzzy
 msgid "Action"
-msgstr ""
+msgstr "Acción"
 
 #. module: server_action_sort
 #: model:ir.actions.server,name:server_action_sort.sort_action_server_lines
+#, fuzzy
 msgid "Action Server Sort Lines"
-msgstr ""
+msgstr "Liñas de ordenación da acción de servidor"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_base_automation__state
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server__state
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_cron__state
+#, fuzzy
 msgid "Action To Do"
-msgstr ""
+msgstr "Acción a realizar"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server_sort_line__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server_sort_line__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server_sort_line__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server_sort_line__field_id
+#, fuzzy
 msgid "Field"
-msgstr ""
+msgstr "Campo"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server_sort_line__field_name
+#, fuzzy
 msgid "Field Name"
-msgstr ""
+msgstr "Nome de campo"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_base_automation__sort_field_id
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server__sort_field_id
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_cron__sort_field_id
+#, fuzzy
 msgid "Field to Sort"
-msgstr ""
+msgstr "Campo para ordenar"
 
 #. module: server_action_sort
 #: model:ir.model.fields,help:server_action_sort.field_base_automation__sort_field_id_model
 #: model:ir.model.fields,help:server_action_sort.field_ir_actions_server__sort_field_id_model
 #: model:ir.model.fields,help:server_action_sort.field_ir_cron__sort_field_id_model
+#, fuzzy
 msgid "For relationship fields, the technical name of the target model"
-msgstr ""
+msgstr "Para campos de relación, o nome técnico do modelo destino"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server_sort_line__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server_sort_line__desc
+#, fuzzy
 msgid "Inverse Order"
-msgstr ""
+msgstr "Orde inversa"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server_sort_line____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server_sort_line__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server_sort_line__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_base_automation__sort_field_id_model
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server__sort_field_id_model
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_cron__sort_field_id_model
+#, fuzzy
 msgid "Model of the Field to Sort"
-msgstr ""
+msgstr "Modelo do campo para ordenar"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server_sort_line__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: server_action_sort
 #: model:ir.model,name:server_action_sort.model_ir_actions_server
+#, fuzzy
 msgid "Server Action"
-msgstr ""
+msgstr "Acción de servidor"
 
 #. module: server_action_sort
 #: model:ir.model,name:server_action_sort.model_ir_actions_server_sort_line
+#, fuzzy
 msgid "Server Actions Sort Lines"
-msgstr ""
+msgstr "Liñas de ordenación das accións de servidor"
 
 #. module: server_action_sort
 #: model:ir.model.fields.selection,name:server_action_sort.selection__ir_actions_server__state__sort
+#, fuzzy
 msgid "Sort"
-msgstr ""
+msgstr "Ordenar"
 
 #. module: server_action_sort
 #: model_terms:ir.ui.view,arch_db:server_action_sort.view_ir_actions_server_form
+#, fuzzy
 msgid "Sort Options"
-msgstr ""
+msgstr "Opcións de ordenación"
 
 #. module: server_action_sort
 #: model:ir.model.fields,field_description:server_action_sort.field_base_automation__sort_line_ids
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_actions_server__sort_line_ids
 #: model:ir.model.fields,field_description:server_action_sort.field_ir_cron__sort_line_ids
+#, fuzzy
 msgid "Sorting Criterias"
-msgstr ""
+msgstr "Criterios de ordenación"
 
 #. module: server_action_sort
 #. odoo-python
 #: code:addons/server_action_sort/models/ir_actions_server.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "The Action Server %s is not correctly set :\n"
 "No lines defined"
 msgstr ""
+"A acción de servidor %s non está configurada correctamente :\n"
+"Non se definiron liñas"
 
 #. module: server_action_sort
 #: model:ir.model.fields,help:server_action_sort.field_base_automation__state
 #: model:ir.model.fields,help:server_action_sort.field_ir_actions_server__state
 #: model:ir.model.fields,help:server_action_sort.field_ir_cron__state
+#, fuzzy
 msgid ""
 "Type of server action. The following values are available:\n"
 "- 'Execute Python Code': a block of python code that will be executed\n"
@@ -158,12 +185,26 @@ msgid ""
 "- 'Create Next Activity': create an activity (Discuss)\n"
 "- 'Send SMS Text Message': send SMS, log them on documents (SMS)"
 msgstr ""
+"Tipo de acción do servidor. Estes son os valores dispoñibles:\n"
+"- 'Executar código Python': un bloque de código Python que se executará\n"
+"- 'Crear un novo rexistro': crear un novo rexistro con novos valores\n"
+"- 'Actualizar rexistro': actualizar os valores dun rexistro\n"
+"- 'Executar varias accións': definir unha acción que activa moitas outras "
+"accións\n"
+"- 'Enviar correo electrónico': publicar unha mensaxe/nota ou enviar un "
+"correo (Conversacións)\n"
+"- 'Engadir seguidores': engadir seguidores a un rexistro (Conversacións)\n"
+"- 'Crear a seguinte actividade': crear unha actividade (Conversacións)\n"
+"- 'Enviar mensaxe SMS': enviar mensaxes SMS e rexistralas nos documentos "
+"(SMS)"
 
 #. module: server_action_sort
 #. odoo-python
 #: code:addons/server_action_sort/models/ir_actions_server.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "You can not run this Action Server that way.\n"
 " Please use contextual 'Action' menu."
 msgstr ""
+"Non pode executar esta acción de servidor dese xeito.\n"
+" Use o menú contextual 'Acción'."
