@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 15:34+0000\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount__company_id
@@ -59,8 +59,9 @@ msgstr "Nome mostrado"
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_product_product__bypass_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_product_template__bypass_global_discount
+#, fuzzy
 msgid "Don't apply global discount"
-msgstr ""
+msgstr "Non aplicar desconto global"
 
 #. module: base_global_discount
 #: model:ir.model.fields,help:base_global_discount.field_global_discount__sequence
@@ -87,10 +88,13 @@ msgstr "ID"
 #. module: base_global_discount
 #: model:ir.model.fields,help:base_global_discount.field_product_product__bypass_global_discount
 #: model:ir.model.fields,help:base_global_discount.field_product_template__bypass_global_discount
+#, fuzzy
 msgid ""
 "If this checkbox is ticked, it means that this product will not be taken "
 "into account when calculating the global discounts."
 msgstr ""
+"Se marca esta caixa, significa que este produto non se terá en conta ao "
+"calcular os descontos globais."
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount____last_update
@@ -114,13 +118,15 @@ msgstr "Xestionar Descontos Globais"
 
 #. module: base_global_discount
 #: model:ir.model,name:base_global_discount.model_product_template
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: base_global_discount
 #: model:ir.model,name:base_global_discount.model_product_product
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_res_partner__supplier_global_discount_ids
