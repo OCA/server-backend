@@ -6,282 +6,340 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 23:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_external_system
 #: model:ir.model.fields,help:base_external_system.field_external_system__company_ids
 #: model:ir.model.fields,help:base_external_system.field_external_system_os__company_ids
+#, fuzzy
 msgid "Access to this system is restricted to these companies."
-msgstr ""
+msgstr "O acceso a este sistema está restrinxido a estas empresas."
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__company_ids
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__company_ids
+#, fuzzy
 msgid "Companies"
-msgstr ""
+msgstr "Empresas"
 
 #. module: base_external_system
 #: model:ir.model.constraint,message:base_external_system.constraint_external_system_name_uniq
+#, fuzzy
 msgid "Connection name must be unique."
-msgstr ""
+msgstr "O nome da conexión debe ser único."
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__create_uid
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__create_date
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__display_name
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: base_external_system
 #: model:ir.model,name:base_external_system.model_external_system
 #: model_terms:ir.ui.view,arch_db:base_external_system.external_system_view_form
+#, fuzzy
 msgid "External System"
-msgstr ""
+msgstr "Sistema externo"
 
 #. module: base_external_system
 #: model:ir.model,name:base_external_system.model_external_system_adapter
+#, fuzzy
 msgid "External System Adapter"
-msgstr ""
+msgstr "Adaptador de sistema externo"
 
 #. module: base_external_system
 #: model:ir.model,name:base_external_system.model_external_system_os
+#, fuzzy
 msgid "External System OS"
-msgstr ""
+msgstr "Sistema externo OS"
 
 #. module: base_external_system
 #: model:ir.actions.act_window,name:base_external_system.external_system_action
 #: model:ir.ui.menu,name:base_external_system.menu_external_system
 #: model_terms:ir.ui.view,arch_db:base_external_system.external_system_view_search
+#, fuzzy
 msgid "External Systems"
-msgstr ""
+msgstr "Sistemas externos"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__fingerprint
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__fingerprint
+#, fuzzy
 msgid "Fingerprint"
-msgstr ""
+msgstr "Pegada dixital"
 
 #. module: base_external_system
 #. odoo-python
 #: code:addons/base_external_system/models/external_system.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Fingerprint cannot be empty when Ignore Fingerprint is not checked."
 msgstr ""
+"A pegada dixital non pode estar baleira se a opción Ignorar pegada dixital "
+"non está marcada."
 
 #. module: base_external_system
 #: model_terms:ir.ui.view,arch_db:base_external_system.external_system_view_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__host
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__host
 #: model_terms:ir.ui.view,arch_db:base_external_system.external_system_view_search
+#, fuzzy
 msgid "Host"
-msgstr ""
+msgstr "Servidor"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__id
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__ignore_fingerprint
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__ignore_fingerprint
+#, fuzzy
 msgid "Ignore Fingerprint"
-msgstr ""
+msgstr "Ignorar pegada dixital"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__interface
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__interface
+#, fuzzy
 msgid "Interface"
-msgstr ""
+msgstr "Interface"
 
 #. module: base_external_system
 #: model_terms:ir.ui.view,arch_db:base_external_system.external_system_view_form
+#, fuzzy
 msgid "Keys"
-msgstr ""
+msgstr "Claves"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system____last_update
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__write_uid
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__write_date
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__name
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__password
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__password
+#, fuzzy
 msgid "Password"
-msgstr ""
+msgstr "Contrasinal"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__port
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__port
 #: model_terms:ir.ui.view,arch_db:base_external_system.external_system_view_search
+#, fuzzy
 msgid "Port"
-msgstr ""
+msgstr "Porto"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__private_key
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__private_key
+#, fuzzy
 msgid "Private Key"
-msgstr ""
+msgstr "Clave privada"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__private_key_password
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__private_key_password
+#, fuzzy
 msgid "Private Key Password"
-msgstr ""
+msgstr "Contrasinal da clave privada"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__remote_path
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__remote_path
+#, fuzzy
 msgid "Remote Path"
-msgstr ""
+msgstr "Ruta remota"
 
 #. module: base_external_system
 #: model:ir.model.fields,help:base_external_system.field_external_system__remote_path
 #: model:ir.model.fields,help:base_external_system.field_external_system_os__remote_path
+#, fuzzy
 msgid "Restrict to this directory path on the remote, if applicable."
-msgstr ""
+msgstr "Restrinxir a esta ruta de directorio no servidor remoto, se procede."
 
 #. module: base_external_system
 #: model:ir.model.fields,help:base_external_system.field_external_system__ignore_fingerprint
 #: model:ir.model.fields,help:base_external_system.field_external_system_os__ignore_fingerprint
+#, fuzzy
 msgid ""
 "Set this to `True` in order to ignore an invalid/unknown fingerprint from "
 "the system."
 msgstr ""
+"Establézao como `True` para ignorar unha pegada dixital non válida/"
+"descoñecida do sistema."
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_adapter__system_id
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__system_id
+#, fuzzy
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__system_type
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__system_type
+#, fuzzy
 msgid "System Type"
-msgstr ""
+msgstr "Tipo de sistema"
 
 #. module: base_external_system
 #: model_terms:ir.ui.view,arch_db:base_external_system.external_system_view_form
+#, fuzzy
 msgid "Test Connection"
-msgstr ""
+msgstr "Probar conexión"
 
 #. module: base_external_system
 #. odoo-python
 #: code:addons/base_external_system/models/external_system_adapter.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "The connection was a success."
-msgstr ""
+msgstr "A conexión foi un éxito."
 
 #. module: base_external_system
 #: model:ir.model.fields,help:base_external_system.field_external_system__name
 #: model:ir.model.fields,help:base_external_system.field_external_system_os__name
+#, fuzzy
 msgid "This is the canonical (humanized) name for the system."
-msgstr ""
+msgstr "É o nome canónico (humanizado) do sistema."
 
 #. module: base_external_system
 #: model:ir.model.fields,help:base_external_system.field_external_system__host
 #: model:ir.model.fields,help:base_external_system.field_external_system_os__host
+#, fuzzy
 msgid "This is the domain or IP address that the system can be reached at."
-msgstr ""
+msgstr "É o dominio ou o enderezo IP de acceso ao sistema."
 
 #. module: base_external_system
 #: model:ir.model.fields,help:base_external_system.field_external_system__fingerprint
 #: model:ir.model.fields,help:base_external_system.field_external_system_os__fingerprint
+#, fuzzy
 msgid ""
 "This is the fingerprint that is advertised by this system in order to "
 "validate its identity."
 msgstr ""
+"É a pegada dixital que anuncia este sistema para validar a súa identidade."
 
 #. module: base_external_system
 #: model:ir.model.fields,help:base_external_system.field_external_system__interface
 #: model:ir.model.fields,help:base_external_system.field_external_system_os__interface
+#, fuzzy
 msgid ""
 "This is the interface that this system represents. It is created "
 "automatically upon creation of the external system."
 msgstr ""
+"É a interface que representa este sistema. Créase automaticamente ao crear o "
+"sistema externo."
 
 #. module: base_external_system
 #: model:ir.model.fields,help:base_external_system.field_external_system__password
 #: model:ir.model.fields,help:base_external_system.field_external_system_os__password
+#, fuzzy
 msgid ""
 "This is the password that is used for authenticating to this system, if "
 "applicable."
 msgstr ""
+"Este é o contrasinal que se utiliza para autenticarse neste sistema, se "
+"procede."
 
 #. module: base_external_system
 #: model:ir.model.fields,help:base_external_system.field_external_system__private_key_password
 #: model:ir.model.fields,help:base_external_system.field_external_system_os__private_key_password
+#, fuzzy
 msgid ""
 "This is the password to unlock the private key that was provided for this "
 "sytem."
 msgstr ""
+"Este é o contrasinal para desbloquear a clave privada que se proporcionou "
+"para este sistema."
 
 #. module: base_external_system
 #: model:ir.model.fields,help:base_external_system.field_external_system__port
 #: model:ir.model.fields,help:base_external_system.field_external_system_os__port
+#, fuzzy
 msgid "This is the port number that the system is listening on."
-msgstr ""
+msgstr "Este é o número de porto no que o sistema está escoitando."
 
 #. module: base_external_system
 #: model:ir.model.fields,help:base_external_system.field_external_system__private_key
 #: model:ir.model.fields,help:base_external_system.field_external_system_os__private_key
+#, fuzzy
 msgid ""
 "This is the private key that is used for authenticating to this system, if "
 "applicable."
 msgstr ""
+"Esta é a clave privada que se utiliza para autenticarse neste sistema, se "
+"procede."
 
 #. module: base_external_system
 #: model:ir.model.fields,help:base_external_system.field_external_system__username
 #: model:ir.model.fields,help:base_external_system.field_external_system_os__username
+#, fuzzy
 msgid ""
 "This is the username that is used for authenticating to this system, if "
 "applicable."
 msgstr ""
+"Este é o nome de usuario que se utiliza para autenticarse neste sistema, se "
+"procede."
 
 #. module: base_external_system
 #: model:ir.model.fields,field_description:base_external_system.field_external_system__username
 #: model:ir.model.fields,field_description:base_external_system.field_external_system_os__username
 #: model_terms:ir.ui.view,arch_db:base_external_system.external_system_view_search
+#, fuzzy
 msgid "Username"
-msgstr ""
+msgstr "Nome de usuario"
