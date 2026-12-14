@@ -6,142 +6,169 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 23:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_user_effective_permissions
 #: model_terms:ir.ui.view,arch_db:base_user_effective_permissions.view_users_form
+#, fuzzy
 msgid "<span class=\"o_stat_text\">Effective permissions</span>"
-msgstr ""
+msgstr "<span class=\"o_stat_text\">Permisos efectivos</span>"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__create_permission
+#, fuzzy
 msgid "Create"
-msgstr ""
+msgstr "Crear"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__create_domain_widget
+#, fuzzy
 msgid "Create domain"
-msgstr ""
+msgstr "Dominio de creación"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__create_domain
+#, fuzzy
 msgid "Create restrictions"
-msgstr ""
+msgstr "Restricións de creación"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__unlink_permission
+#, fuzzy
 msgid "Delete"
-msgstr ""
+msgstr "Eliminar"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__unlink_domain_widget
+#, fuzzy
 msgid "Delete domain"
-msgstr ""
+msgstr "Dominio de eliminación"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__unlink_domain
+#, fuzzy
 msgid "Delete restrictions"
-msgstr ""
+msgstr "Restricións de eliminación"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: base_user_effective_permissions
 #: model:ir.model,name:base_user_effective_permissions.model_res_users_effective_permission
+#, fuzzy
 msgid "Effective permissions"
-msgstr ""
+msgstr "Permisos efectivos"
 
 #. module: base_user_effective_permissions
 #. odoo-python
 #: code:addons/base_user_effective_permissions/models/res_users.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Effective permissions for %s"
-msgstr ""
+msgstr "Permisos efectivos para %s"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__model_human_name
+#, fuzzy
 msgid "Human readable model name"
-msgstr ""
+msgstr "Nome do modelo lexible"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__model_id
+#, fuzzy
 msgid "Model"
-msgstr ""
+msgstr "Modelo"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__model_name
+#, fuzzy
 msgid "Model name"
-msgstr ""
+msgstr "Nome do modelo"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__read_permission
+#, fuzzy
 msgid "Read"
-msgstr ""
+msgstr "Ler"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__read_domain_widget
+#, fuzzy
 msgid "Read domain"
-msgstr ""
+msgstr "Dominio de lectura"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__read_domain
+#, fuzzy
 msgid "Read restrictions"
-msgstr ""
+msgstr "Restricións de lectura"
 
 #. module: base_user_effective_permissions
 #: model:ir.model,name:base_user_effective_permissions.model_res_users
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__write_permission
+#, fuzzy
 msgid "Write"
-msgstr ""
+msgstr "Escribir"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__write_domain_widget
+#, fuzzy
 msgid "Write domain"
-msgstr ""
+msgstr "Dominio de escritura"
 
 #. module: base_user_effective_permissions
 #: model:ir.model.fields,field_description:base_user_effective_permissions.field_res_users_effective_permission__write_domain
+#, fuzzy
 msgid "Write restrictions"
-msgstr ""
+msgstr "Restricións de escritura"
