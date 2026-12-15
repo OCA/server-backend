@@ -6,158 +6,188 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_user_role_history
 #: model_terms:ir.ui.view,arch_db:base_user_role_history.res_users_form_view
+#, fuzzy
 msgid "<span class=\"o_stat_text\">Last update of roles</span>"
-msgstr ""
+msgstr "<span class=\"o_stat_text\">Última actualización dos roles</span>"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__performed_action
 #: model_terms:ir.ui.view,arch_db:base_user_role_history.base_user_role_line_history_search_view
+#, fuzzy
 msgid "Action"
-msgstr ""
+msgstr "Acción"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__new_is_enabled
+#, fuzzy
 msgid "Active after edit"
-msgstr ""
+msgstr "Activo despois de editar"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__old_is_enabled
+#, fuzzy
 msgid "Active before edit"
-msgstr ""
+msgstr "Activo antes de editar"
 
 #. module: base_user_role_history
 #: model:ir.model.fields.selection,name:base_user_role_history.selection__base_user_role_line_history__performed_action__add
+#, fuzzy
 msgid "Add"
-msgstr ""
+msgstr "Engadir"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: base_user_role_history
 #: model_terms:ir.ui.view,arch_db:base_user_role_history.base_user_role_line_history_form_view
 #: model_terms:ir.ui.view,arch_db:base_user_role_history.base_user_role_line_history_tree_view
+#, fuzzy
 msgid "Date and time of edition"
-msgstr ""
+msgstr "Data e hora de edición"
 
 #. module: base_user_role_history
 #: model:ir.model.fields.selection,name:base_user_role_history.selection__base_user_role_line_history__performed_action__unlink
+#, fuzzy
 msgid "Delete"
-msgstr ""
+msgstr "Eliminar"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: base_user_role_history
 #: model:ir.model.fields.selection,name:base_user_role_history.selection__base_user_role_line_history__performed_action__edit
+#, fuzzy
 msgid "Edit"
-msgstr ""
+msgstr "Editar"
 
 #. module: base_user_role_history
 #: model_terms:ir.ui.view,arch_db:base_user_role_history.base_user_role_line_history_form_view
+#, fuzzy
 msgid "Edited user"
-msgstr ""
+msgstr "Usuario editado"
 
 #. module: base_user_role_history
 #: model_terms:ir.ui.view,arch_db:base_user_role_history.base_user_role_line_history_form_view
 #: model_terms:ir.ui.view,arch_db:base_user_role_history.base_user_role_line_history_tree_view
+#, fuzzy
 msgid "Editor"
-msgstr ""
+msgstr "Editor"
 
 #. module: base_user_role_history
 #: model_terms:ir.ui.view,arch_db:base_user_role_history.base_user_role_line_history_search_view
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: base_user_role_history
 #: model:ir.model,name:base_user_role_history.model_base_user_role_line_history
+#, fuzzy
 msgid "History of user roles"
-msgstr ""
+msgstr "Historial de roles"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_res_users__last_role_line_modification
+#, fuzzy
 msgid "Last Role Line Modification"
-msgstr ""
+msgstr "Última modificación da liña de rol"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__new_date_to
+#, fuzzy
 msgid "New end date"
-msgstr ""
+msgstr "Nova data de fin"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__new_role_id
 #: model_terms:ir.ui.view,arch_db:base_user_role_history.base_user_role_line_history_search_view
+#, fuzzy
 msgid "New role"
-msgstr ""
+msgstr "Novo rol"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__new_date_from
+#, fuzzy
 msgid "New start date"
-msgstr ""
+msgstr "Nova data de inicio"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__old_date_to
+#, fuzzy
 msgid "Old end date"
-msgstr ""
+msgstr "Antiga data de fin"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__old_role_id
 #: model_terms:ir.ui.view,arch_db:base_user_role_history.base_user_role_line_history_search_view
+#, fuzzy
 msgid "Old role"
-msgstr ""
+msgstr "Antigo rol"
 
 #. module: base_user_role_history
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__old_date_from
+#, fuzzy
 msgid "Old start date"
-msgstr ""
+msgstr "Antiga data de inicio"
 
 #. module: base_user_role_history
 #. odoo-python
 #: code:addons/base_user_role_history/models/res_users.py:0
 #: model_terms:ir.ui.view,arch_db:base_user_role_history.res_users_form_view
+#, fuzzy
 msgid "Roles history"
-msgstr ""
+msgstr "Historial de roles"
 
 #. module: base_user_role_history
 #: model:ir.model,name:base_user_role_history.model_res_users
 #: model:ir.model.fields,field_description:base_user_role_history.field_base_user_role_line_history__user_id
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #. module: base_user_role_history
 #: model:ir.model,name:base_user_role_history.model_res_users_role_line
+#, fuzzy
 msgid "Users associated to a role"
-msgstr ""
+msgstr "Usuarios asociados a un rol"
