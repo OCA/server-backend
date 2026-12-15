@@ -6,140 +6,168 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: base_global_discount
 #: model:ir.model,name:base_global_discount.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount__discount
+#, fuzzy
 msgid "Discount"
-msgstr ""
+msgstr "Desconto"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount__name
+#, fuzzy
 msgid "Discount Name"
-msgstr ""
+msgstr "Nome do desconto"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount__discount_scope
+#, fuzzy
 msgid "Discount Scope"
-msgstr ""
+msgstr "Ámbito do desconto"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_product_product__bypass_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_product_template__bypass_global_discount
+#, fuzzy
 msgid "Don't apply global discount"
-msgstr ""
+msgstr "Non aplicar desconto global"
 
 #. module: base_global_discount
 #: model:ir.model.fields,help:base_global_discount.field_global_discount__sequence
+#, fuzzy
 msgid "Gives the order to apply discounts"
-msgstr ""
+msgstr "Orde na que se aplicarán os descontos"
 
 #. module: base_global_discount
 #: model:ir.model,name:base_global_discount.model_global_discount
+#, fuzzy
 msgid "Global Discount"
-msgstr ""
+msgstr "Desconto global"
 
 #. module: base_global_discount
 #: model:ir.actions.act_window,name:base_global_discount.action_global_discount_tree
 #: model:ir.ui.menu,name:base_global_discount.menu_global_discount
 #: model_terms:ir.ui.view,arch_db:base_global_discount.global_discount_view_form
+#, fuzzy
 msgid "Global Discounts"
-msgstr ""
+msgstr "Descontos globais"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: base_global_discount
 #: model:ir.model.fields,help:base_global_discount.field_product_product__bypass_global_discount
 #: model:ir.model.fields,help:base_global_discount.field_product_template__bypass_global_discount
+#, fuzzy
 msgid ""
 "If this checkbox is ticked, it means that this product will not be taken "
 "into account when calculating the global discounts."
 msgstr ""
+"Se marca esta caixa, significa que este produto non se terá en conta ao "
+"calcular os descontos globais."
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: base_global_discount
 #: model:res.groups,name:base_global_discount.group_global_discount
+#, fuzzy
 msgid "Manage Global Discounts"
-msgstr ""
+msgstr "Xestionar descontos globais"
 
 #. module: base_global_discount
 #: model:ir.model,name:base_global_discount.model_product_template
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: base_global_discount
 #: model:ir.model,name:base_global_discount.model_product_product
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_res_partner__supplier_global_discount_ids
 #: model:ir.model.fields,field_description:base_global_discount.field_res_users__supplier_global_discount_ids
 #: model_terms:ir.ui.view,arch_db:base_global_discount.res_partner_form_view
+#, fuzzy
 msgid "Purchase Global Discounts"
-msgstr ""
+msgstr "Descontos globais de compra"
 
 #. module: base_global_discount
 #: model:ir.model.fields.selection,name:base_global_discount.selection__global_discount__discount_scope__purchase
+#, fuzzy
 msgid "Purchases"
-msgstr ""
+msgstr "Compras"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_res_partner__customer_global_discount_ids
 #: model:ir.model.fields,field_description:base_global_discount.field_res_users__customer_global_discount_ids
 #: model_terms:ir.ui.view,arch_db:base_global_discount.res_partner_form_view
+#, fuzzy
 msgid "Sale Global Discounts"
-msgstr ""
+msgstr "Descontos de venda globais"
 
 #. module: base_global_discount
 #: model:ir.model.fields.selection,name:base_global_discount.selection__global_discount__discount_scope__sale
+#, fuzzy
 msgid "Sales"
-msgstr ""
+msgstr "Vendas"
 
 #. module: base_global_discount
 #: model:ir.model.fields,field_description:base_global_discount.field_global_discount__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
