@@ -6,16 +6,19 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_group_backend
 #: model:res.groups,comment:base_group_backend.base_group_backend
+#, fuzzy
 msgid ""
 "\n"
 "            This group is used to gives user backend access.\n"
@@ -30,112 +33,152 @@ msgid ""
 "            to Odoo backend (`/web`).\n"
 "        "
 msgstr ""
+"\n"
+"            Este grupo úsase para dar acceso ao backend aos usuarios.\n"
+"\n"
+"            Mentres que os usuarios de `base.group_user` reciben moitos "
+"accesos predeterminados,\n"
+"            o que dificulta definir correctamente os accesos a rexistros/"
+"regras/menús.\n"
+"\n"
+"            Así pois, por unha cuestión de mantemento, non se debe ligar "
+"ningún dereito de acceso, regra,\n"
+"            menú, etc. directamente a este grupo.\n"
+"\n"
+"            O único propósito destes grupos é poder obter unha sesión\n"
+"            no backend de Odoo (`/web`).\n"
+"        "
 
 #. module: base_group_backend
 #: model:res.groups,comment:base_group_backend.group_backend_ui_users
+#, fuzzy
 msgid ""
 "\n"
 "            This group is used to gives user basic ui access.\n"
 "        "
 msgstr ""
+"\n"
+"            Este grupo úsase para dar aos usuarios acceso básico á "
+"interface.\n"
+"        "
 
 #. module: base_group_backend
 #: model:ir.model,name:base_group_backend.model_backend_dummy_model
+#, fuzzy
 msgid "Backend Dummy Model demo"
-msgstr ""
+msgstr "Modelo demo Backend Dummy"
 
 #. module: base_group_backend
 #: model:res.groups,name:base_group_backend.group_backend_ui_users
+#, fuzzy
 msgid "Backend UI user"
-msgstr ""
+msgstr "Usuario da interface do backend"
 
 #. module: base_group_backend
 #: model:res.groups,name:base_group_backend.base_group_backend
+#, fuzzy
 msgid "Backend user"
-msgstr ""
+msgstr "Usuario do backend"
 
 #. module: base_group_backend
 #: model:ir.model.fields,field_description:base_group_backend.field_backend_dummy_model__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: base_group_backend
 #: model:ir.model.fields,field_description:base_group_backend.field_backend_dummy_model__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: base_group_backend
 #: model:ir.model.fields,field_description:base_group_backend.field_backend_dummy_model__date_start
+#, fuzzy
 msgid "Date Start"
-msgstr ""
+msgstr "Data de inicio"
 
 #. module: base_group_backend
 #: model:ir.model.fields,field_description:base_group_backend.field_backend_dummy_model__date_stop
+#, fuzzy
 msgid "Date Stop"
-msgstr ""
+msgstr "Data de parada"
 
 #. module: base_group_backend
 #: model:ir.model.fields,field_description:base_group_backend.field_backend_dummy_model__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: base_group_backend
 #: model:ir.actions.act_window,name:base_group_backend.action_dummy_list
+#, fuzzy
 msgid "Dummies"
-msgstr ""
+msgstr "Dummies"
 
 #. module: base_group_backend
 #: model:ir.ui.menu,name:base_group_backend.menu_dummy_menu
 #: model:ir.ui.menu,name:base_group_backend.menu_dummy_root
+#, fuzzy
 msgid "Dummy"
-msgstr ""
+msgstr "Dummy"
 
 #. module: base_group_backend
 #: model:ir.ui.menu,name:base_group_backend.menu_dummy_list
+#, fuzzy
 msgid "Dummy list"
-msgstr ""
+msgstr "Lista de dummies"
 
 #. module: base_group_backend
 #: model:ir.ui.menu,name:base_group_backend.menu_dummy_list_no_group
+#, fuzzy
 msgid "Dummy list No group"
-msgstr ""
+msgstr "Lista de dummies sen grupo"
 
 #. module: base_group_backend
 #: model:ir.model.fields,field_description:base_group_backend.field_backend_dummy_model__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: base_group_backend
 #: model:ir.model.fields,field_description:base_group_backend.field_backend_dummy_model__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: base_group_backend
 #: model:ir.model.fields,field_description:base_group_backend.field_backend_dummy_model__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: base_group_backend
 #: model:ir.model,name:base_group_backend.model_ir_ui_menu
+#, fuzzy
 msgid "Menu"
-msgstr ""
+msgstr "Menú"
 
 #. module: base_group_backend
 #: model:ir.model.fields,field_description:base_group_backend.field_backend_dummy_model__my_other_value
+#, fuzzy
 msgid "My Other Value"
-msgstr ""
+msgstr "O meu outro valor"
 
 #. module: base_group_backend
 #: model:ir.model.fields,field_description:base_group_backend.field_backend_dummy_model__my_value
+#, fuzzy
 msgid "My Value"
-msgstr ""
+msgstr "O meu valor"
 
 #. module: base_group_backend
 #: model:ir.ui.menu,name:base_group_backend.menu_root_no_group
+#, fuzzy
 msgid "No Group"
-msgstr ""
+msgstr "Sen grupo"
 
 #. module: base_group_backend
 #: model:ir.model,name:base_group_backend.model_res_users
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "Usuario"
