@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2024 Camptocamp SA
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
 <odoo>
     <record id="view_res_users_form_inherit_company" model="ir.ui.view">
         <field name="name">res.users.form.inherit.company</field>
@@ -6,14 +8,24 @@
         <field name="inherit_id" ref="base_user_role.view_res_users_form_inherit" />
         <field name="arch" type="xml">
             <field name="role_id" position="attributes">
+                <!-- Remove the domain on existing roles: the same role can be set
+                  several times on a user (e.g. with different dates), as long as
+                  the companies of these lines don't overlap
+                  (see `_check_role_company_unique`). -->
                 <attribute name="domain">[]</attribute>
             </field>
+
+            <!-- Add `company_ids` -->
             <xpath
                 expr="//field[@name='role_line_ids']//field[@name='role_id']"
                 position="after"
             >
                 <field name="allowed_company_ids" column_invisible="1" />
-                <field name="company_id" groups="base.group_multi_company" />
+                <field
+                    name="company_ids"
+                    widget="many2many_tags"
+                    groups="base.group_multi_company"
+                />
             </xpath>
         </field>
     </record>
