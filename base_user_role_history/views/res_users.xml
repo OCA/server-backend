@@ -15,6 +15,7 @@
                     class="oe_stat_button"
                     icon="history"
                     type="object"
+                    groups="base.group_erp_manager"
                 >
                     <div class="o_stat_info">
                         <span class="o_stat_text">Last update of roles</span>

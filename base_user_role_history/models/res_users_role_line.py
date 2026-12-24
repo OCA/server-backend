@@ -13,25 +13,29 @@ class ResUsersRoleLine(models.Model):
             "old_date_from": role_line.date_from,
             "old_date_to": role_line.date_to,
             "old_is_enabled": role_line.is_enabled,
-            "new_role_id": role_line_vals.get("role_id", role_line.role_id.id),
-            "new_date_from": role_line_vals.get("date_from", role_line.date_from),
-            "new_date_to": role_line_vals.get("date_to", role_line.date_to),
-            "new_is_enabled": role_line_vals.get("is_enabled", role_line.is_enabled),
         }
 
     def write(self, vals):
-        history_lines = []
-        for line in self:
-            history_line = self._prepare_role_line_history_lines_write(line, vals)
-            if (
-                history_line["old_role_id"] == history_line["new_role_id"]
-                and history_line["old_date_from"] == history_line["new_date_from"]
-                and history_line["old_date_to"] == history_line["new_date_to"]
-                and history_line["old_is_enabled"] == history_line["new_is_enabled"]
-            ):
-                continue
-            history_lines.append(history_line)
+        old_values = [
+            (line, self._prepare_role_line_history_lines_write(line, vals))
+            for line in self
+        ]
         res = super().write(vals)
+        history_lines = []
+        for line, history_line in old_values:
+            # Read the record, not vals: values are normalised and
+            # is_enabled is computed from the new dates.
+            history_line.update(
+                new_role_id=line.role_id.id,
+                new_date_from=line.date_from,
+                new_date_to=line.date_to,
+                new_is_enabled=line.is_enabled,
+            )
+            if any(
+                history_line[f"old_{name}"] != history_line[f"new_{name}"]
+                for name in ("role_id", "date_from", "date_to", "is_enabled")
+            ):
+                history_lines.append(history_line)
         self.env["base.user.role.line.history"].sudo().create(history_lines)
         return res
 
@@ -48,11 +52,20 @@ class ResUsersRoleLine(models.Model):
 
     @api.model_create_multi
     def create(self, vals_list):
-        history_lines = []
-        for line in vals_list:
-            history_line = self._prepare_role_line_history_lines_create(line)
-            history_lines.append(history_line)
         res = super().create(vals_list)
+        history_lines = []
+        for vals, line in zip(vals_list, res, strict=True):
+            history_line = self._prepare_role_line_history_lines_create(
+                {
+                    **vals,
+                    "user_id": line.user_id.id,
+                    "role_id": line.role_id.id,
+                    "date_from": line.date_from,
+                    "date_to": line.date_to,
+                    "is_enabled": line.is_enabled,
+                }
+            )
+            history_lines.append(history_line)
         self.env["base.user.role.line.history"].sudo().create(history_lines)
         return res
 
